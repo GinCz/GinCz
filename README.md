@@ -22,7 +22,7 @@
 
 <br/>
 
-**Senior Windows & Linux Server Administrator · Automation & DevOps Engineer**  
+**Senior Windows & Linux Server Administrator | Infrastructure & Server Automation | Cloudflare, Networking & VPN Security | B2B / HPP / Remote / Freelance**  
 **Windows (.EXE) & Android Application Developer · Cyber Security & PCI DSS Analyst**  
 *Prague, Czech Republic · [github.com/GinCz](https://github.com/GinCz) · [linkedin.com/in/gincz](https://www.linkedin.com/in/gincz/) · [ekaterinburg-sro.eu](https://ekaterinburg-sro.eu)*
 
